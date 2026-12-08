@@ -308,8 +308,8 @@
     "id": "enterprise",
     "img": "img/ent-cover.jpg",
     "title": "Enterprise AI Assistant",
-    "full": "Enterprise AI Assistant for Construction Management",
-    "sub": "One conversational interface across ACC, Procore and SharePoint",
+    "full": "Enterprise AI Assistant: One question, answers from every construction system",
+    "sub": "A conversational assistant that gives field teams sourced answers from ACC, Procore and SharePoint in plain language. Its design convinced the client to take the proof of concept forward.",
     "role": "Lead UX Designer",
     "scope": "UX, UI, Conversational design",
     "plat": "Web, AI",
@@ -318,103 +318,55 @@
       {
         "h": "Project overview",
         "p": [
-          "Enterprise AI Assistant is a web-based AI assistant that helps field superintendents and project teams retrieve project information from Autodesk Construction Cloud (ACC), Procore, and SharePoint using natural language. The challenge was eliminating the need for users to manually search across multiple disconnected platforms by providing a single, AI-powered interface for fast and accurate information retrieval."
+          "A web-based AI assistant for field superintendents and project teams in construction. Instead of searching Autodesk Construction Cloud (ACC), Procore and SharePoint one by one, users ask a question in plain language and get one consolidated answer that shows where it came from."
         ],
-        "html": "<div class=\"glance\"><div><small>Platform</small><b>Web, AI</b></div><div><small>Systems</small><b>ACC, Procore, SharePoint</b></div><div><small>Role</small><b>Lead UX Designer</b></div><div><small>Status</small><b>Proof of concept</b></div></div>"
+        "html": "<div class=\"glance\"><div><small>Platform</small><b>Web, AI</b></div><div><small>Systems</small><b>ACC, Procore, SharePoint</b></div><div><small>Users</small><b>Field superintendents, project teams</b></div><div><small>Status</small><b>Proof of concept</b></div></div><div class=\"grid\"><div class=\"card\"><span class=\"n\">PROBLEM</span><h5>Three tools for one question</h5><p>Project information was spread across ACC, Procore and SharePoint, each with its own search, and users often didn’t know which one held the answer.</p></div><div class=\"card\"><span class=\"n\">MY ROLE</span><h5>Lead UX, conversational design</h5><p>Ran stakeholder discussions, designed the conversational experience and high-fidelity UI in Figma, and refined the flows with stakeholder feedback.</p></div><div class=\"card\"><span class=\"n\">RESULT</span><h5>Client moved forward</h5><p>The proof of concept made the value clear enough that the client agreed to take the project forward.</p></div></div>"
       },
       {
-        "h": "Before the redesign",
+        "h": "The problem",
         "p": [
-          "Field teams checked Autodesk Construction Cloud, Procore and SharePoint one by one, each with its own search, to answer a single question."
+          "To answer a single question, such as the status of an RFI or where a drawing lives, field teams had to check ACC, Procore and SharePoint one by one. Each tool had its own search, and users often didn’t know which system held the information, so simple questions took far longer than they should."
         ],
         "img": "img/ent-before.jpg",
         "cap": "Before: project information spread across separate tools, each searched by hand (illustrative recreation)."
       },
       {
-        "h": "After the redesign",
-        "p": [
-          "One assistant inside the project workspace answers in plain language, shows which system each result came from, and keeps past conversations a click away."
-        ],
-        "img": "img/ent-s4.jpg",
-        "cap": "After: one conversational interface across ACC, Procore and SharePoint, with history and sources."
-      },
-      {
         "h": "My role",
         "p": [
-          "I was the Lead UX Designer responsible for designing the conversational experience and user interface for the AI assistant. I collaborated with business stakeholders and technical teams to understand user workflows, simplify complex AI interactions, create high-fidelity designs, and design a seamless experience for querying project information across multiple enterprise systems."
+          "I was the Lead UX Designer for the assistant, responsible for the conversational experience and the interface. I worked with business stakeholders and technical teams to understand how people search today, simplify the AI interactions, and design one experience for querying information across all three enterprise systems."
         ]
       },
       {
         "h": "How I approached it",
         "p": [
-          "I started by talking with stakeholders to understand how people currently search for answers across ACC, Procore and SharePoint, and where that slows them down. Those conversations showed me that users think in questions, not in systems.",
-          "From there I went back to the stakeholders in a series of discussions, shared high-fidelity designs and refined the flows with their feedback until we agreed on the final screens."
+          "I started by talking with stakeholders about how people currently find answers across ACC, Procore and SharePoint, and where that slows them down. The key insight: users think in questions, not in systems.",
+          "I then worked through a series of reviews with stakeholders, sharing high-fidelity designs and refining the flows with their feedback until we agreed on the final screens."
         ]
       },
       {
         "h": "Key design decisions",
         "subs": [
           {
-            "h": "Decision 1: Designing AI around user intent instead of data sources",
-            "p": [
-              "Field users often didn’t know whether project information was stored in Procore, Autodesk Construction Cloud (ACC), or SharePoint. Requiring users to choose a data source before searching added unnecessary complexity and slowed down decision-making.",
-              "I designed the AI assistant to accept natural language questions without requiring users to specify where the information was stored. The assistant orchestrates searches across multiple platforms and presents a single, consolidated response, allowing users to focus on their questions rather than the underlying systems."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Eliminated the need to navigate multiple applications",
-              "Reduced search time for critical project information",
-              "Simplified the experience for non-technical and non-licensed users",
-              "Created a unified search experience across enterprise platforms"
-            ],
+            "h": "Decision 1: Designing around the question, not the data source",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Users often didn’t know whether information lived in Procore, ACC or SharePoint. Making them pick a source before searching added friction and slowed decisions.</p></div><div class=\"after\"><small>DECISION</small><p>The assistant accepts plain-language questions with no source to choose. It searches across all three platforms and returns one consolidated answer.</p></div></div><h4>Impact</h4><ul><li>No switching between applications to answer one question</li><li>Works for non-technical and non-licensed users who don’t know the underlying systems</li><li>One search experience across all enterprise platforms</li></ul>",
             "img": "img/ent-s2.jpg",
             "cap": "One question, one consolidated answer, with no need to pick a data source first."
           },
           {
-            "h": "Decision 2: Reducing the blank-screen effect with guided conversations",
-            "p": [
-              "Users unfamiliar with AI assistants often hesitate because they don’t know what questions to ask. A blank chat interface can create uncertainty and slow adoption.",
-              "To encourage engagement, I designed the assistant with suggested prompts for common construction tasks, such as finding pending RFIs, checking task status, and locating project documents. This provided users with clear starting points while allowing them to ask custom questions using natural language."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Lowered the learning curve for first-time users",
-              "Increased confidence in interacting with the AI assistant",
-              "Encouraged faster adoption by demonstrating practical use cases",
-              "Reduced friction during the initial user experience"
-            ],
+            "h": "Decision 2: Guided prompts to beat the blank screen",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>People new to AI assistants often freeze in front of an empty chat box because they don’t know what to ask.</p></div><div class=\"after\"><small>DECISION</small><p>Suggested prompts for common construction tasks, such as finding pending RFIs, checking task status or locating documents, give a clear starting point while still allowing custom questions.</p></div></div><h4>Impact</h4><ul><li>Lower learning curve for first-time users</li><li>Shows practical use cases from the very first screen</li></ul>",
             "img": "img/ent-s1.jpg",
             "cap": "Suggested prompts give first-time users a starting point."
           },
           {
-            "h": "Decision 3: Building trust through transparent AI responses",
-            "p": [
-              "In construction projects, decisions rely on accurate and verifiable information. Users needed confidence that AI-generated answers were coming from trusted enterprise systems.",
-              "I designed response cards that clearly identified the source platform (Procore, ACC, or SharePoint), displayed relevant project details, and included metadata such as update timestamps. This provided transparency into where information originated and helped users quickly validate AI responses."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Increased user trust in AI-generated answers",
-              "Improved transparency by exposing data sources",
-              "Reduced uncertainty when making project decisions",
-              "Supported enterprise governance and accountability"
-            ],
+            "h": "Decision 3: Building trust with transparent answers",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Construction decisions depend on accurate, verifiable information. Users needed to know an AI answer came from a trusted system.</p></div><div class=\"after\"><small>DECISION</small><p>Response cards show the source platform (Procore, ACC or SharePoint), the key project details and when the record was last updated, with a link back to the source.</p></div></div><h4>Impact</h4><ul><li>Users can verify any answer in seconds</li><li>Clear data sources support enterprise governance and accountability</li></ul>",
             "img": "img/ent-s4.jpg",
             "cap": "Response cards show the source platform, status and last-updated time, with links back to the source."
           },
           {
             "h": "Decision 4: Making conversations easy to resume",
-            "p": [
-              "Field users frequently return to previous discussions to revisit RFIs, task updates, or project documents. Starting every interaction from scratch would reduce efficiency and make it harder to reference earlier information.",
-              "I designed a conversation history panel that organizes previous interactions by date and topic, allowing users to quickly reopen past conversations without repeating the same questions. This made the assistant feel more like a productivity tool than a one-time search interface."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Enabled quick access to previous AI conversations",
-              "Reduced repetitive searches",
-              "Improved productivity for recurring project queries",
-              "Created a familiar chat experience for enterprise users"
-            ],
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Field users keep coming back to the same RFIs, tasks and documents. Starting from scratch each time meant repeating the same questions.</p></div><div class=\"after\"><small>DECISION</small><p>A conversation history panel groups past chats by date and topic, so users can reopen a thread instead of asking again.</p></div></div><h4>Impact</h4><ul><li>Fewer repeated searches for recurring questions</li><li>Makes the assistant feel like an everyday productivity tool, not a one-off search box</li></ul>",
             "img": "img/ent-s3.jpg",
             "cap": "Conversation history grouped by date and topic."
           }
@@ -423,17 +375,9 @@
       {
         "h": "Outcome",
         "p": [
-          "Because the design made the value of the assistant clear, the client agreed to move the project forward after the proof of concept. It gave field teams one conversational way to reach construction project information across multiple enterprise platforms.",
-          "Key outcomes included:"
+          "The design made the value of the assistant clear, and the client agreed to move the project forward after the proof of concept."
         ],
-        "ul": [
-          "Unified project information from Autodesk Construction Cloud, Procore, and SharePoint into a single AI-powered interface",
-          "Simplified information retrieval through natural language interactions",
-          "Reduced dependency on manual searches across multiple applications",
-          "Improved accessibility for field teams without requiring knowledge of underlying data sources",
-          "Established a scalable UX foundation for future enterprise AI capabilities and multi-step reasoning workflows"
-        ],
-        "html": "<div class=\"stat\"><b>Approved</b><span>The client agreed to move forward after the proof of concept</span></div>"
+        "html": "<div class=\"stat\"><b>Approved</b><span>The client agreed to move forward after the proof of concept</span></div><div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><h5>For field teams</h5><p>One conversational way to reach project information across ACC, Procore and SharePoint, without knowing where it is stored.</p></div><div class=\"card\"><span class=\"n\">02</span><h5>For the product</h5><p>A scalable UX foundation for future enterprise AI features, including multi-step reasoning workflows.</p></div></div>"
       }
     ],
     "note": "This project was developed as a Proof of Concept (PoC). Due to confidentiality, other business metrics cannot be disclosed.",
