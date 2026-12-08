@@ -245,8 +245,8 @@
     "id": "median",
     "img": "img/ma-cover.jpg",
     "title": "Median America",
-    "full": "Median America: Manufacturing Switchgear Application",
-    "sub": "Replacing paper switchgear records with a digital production platform",
+    "full": "Median America: From paper to tablet on a switchgear shop floor",
+    "sub": "A tablet and web platform that took assembly, testing and inspection off paper, and gave managers live labour and progress data for the first time.",
     "role": "Lead UX Designer",
     "scope": "UX, UI, Workflows",
     "plat": "Web and tablet",
@@ -255,65 +255,40 @@
       {
         "h": "Project overview",
         "p": [
-          "Median America Digital Manufacturing Platform is a web and tablet application that helps manufacturing operators, inspectors, and supervisors digitize assembly, testing, and inspection workflows for high-voltage switchgear production. The challenge was replacing a paper-based documentation process with a streamlined digital solution that improved traceability, reduced errors, and provided real-time visibility into production progress."
+          "A web and tablet platform for a high-voltage switchgear manufacturer. It replaced paper records across assembly, testing and final inspection with one guided digital workflow, and added automatic time tracking so managers could finally see where labour hours went."
         ],
-        "html": "<div class=\"glance\"><div><small>Platform</small><b>Web and tablet</b></div><div><small>Users</small><b>Operators, inspectors, supervisors</b></div><div><small>Role</small><b>Lead UX Designer</b></div><div><small>Industry</small><b>High-voltage switchgear</b></div></div><div class=\"pair\"><div class=\"before\"><small>BEFORE</small><h5>Paper forms</h5><p>Operators filled in paper by hand during assembly, testing and final inspection. The result was duplicate work, misplaced records and delays between departments.</p></div><div class=\"after\"><small>AFTER</small><h5>One guided digital flow</h5><p>Each production stage is completed in a single app. Information entered at one stage carries forward automatically.</p></div></div>"
+        "html": "<div class=\"glance\"><div><small>Platform</small><b>Web and tablet</b></div><div><small>Users</small><b>Operators, inspectors, managers</b></div><div><small>Industry</small><b>High-voltage switchgear</b></div><div><small>Status</small><b>Delivered to client</b></div></div><div class=\"grid\"><div class=\"card\"><span class=\"n\">PROBLEM</span><h5>Paper at every stage</h5><p>Every production stage ran on paper forms, so data was entered twice, records went missing and labour time was invisible.</p></div><div class=\"card\"><span class=\"n\">MY ROLE</span><h5>Lead UX, end to end</h5><p>Mapped workflows with domain experts, designed role-based tablet and web experiences, built high-fidelity UI in Figma and handed off to developers.</p></div><div class=\"card\"><span class=\"n\">RESULT</span><h5>One guided digital flow</h5><p>Web and tablet apps delivered to the client. Paper checklists for assembly, testing and inspection replaced, and man-hours tracked automatically by breaker type.</p></div></div>"
+      },
+      {
+        "h": "The problem",
+        "p": [
+          "Operators filled in paper checklists by hand during assembly, testing and final inspection. The same data was written again at each stage, records went missing between departments, and managers had no reliable way to know how long any task actually took. Without that, they couldn't spot bottlenecks or compare productivity across breaker types."
+        ]
       },
       {
         "h": "My role",
         "p": [
-          "I was the Lead UX Designer responsible for designing the user experience and interface for the web and tablet application. I worked closely with business stakeholders, developers, and domain experts to understand manufacturing workflows, create user flows, wireframes, and high-fidelity designs, and ensure the solution met both user and business requirements."
-        ],
-        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">OPERATORS</span><h5>Tablet app</h5><p>A simple, task-focused interface to complete assembly, testing and inspection on the shop floor.</p></div><div class=\"card\"><span class=\"n\">MANAGERS</span><h5>Web dashboard</h5><p>Production status, approval queues, quality trends, total man-hours and average cycle time by breaker type.</p></div></div>"
+          "I led UX and UI for both the tablet and web applications. I worked with business stakeholders, developers and manufacturing domain experts to understand the production process, mapped the user flows, and designed directly in high fidelity in Figma through to developer handoff."
+        ]
       },
       {
         "h": "Key design decisions",
         "subs": [
           {
-            "h": "Decision 1: Digitizing the end-to-end production workflow",
-            "p": [
-              "The existing workflow relied on paper forms that operators manually filled out during assembly, testing, and final inspection. This caused duplicate work, misplaced records, and delays between departments.",
-              "I redesigned the workflow into a guided digital process that allowed users to complete each production stage within a single application. Information entered at one stage automatically carried forward, reducing repetitive data entry while ensuring consistent documentation throughout the production lifecycle."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Eliminated paper-based documentation",
-              "Reduced duplicate data entry",
-              "Improved traceability across departments",
-              "Created a consistent user experience from assembly to inspection"
-            ],
+            "h": "Decision 1: One guided flow instead of separate paper forms",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Each production stage had its own paper form, so the same information was entered again and again.</p></div><div class=\"after\"><small>DECISION</small><p>I turned the process into one guided digital flow. Data entered at one stage carries forward automatically to the next, with quality checkpoints built in.</p></div></div><h4>Impact</h4><ul><li>No more duplicate data entry</li><li>Consistent records from assembly to final inspection</li><li>Full traceability for every breaker, across departments</li></ul>",
             "img": "img/ma-d1.jpg",
             "cap": "Before: paper checklists. After: guided digital stages with quality check points on tablet."
           },
           {
-            "h": "Decision 2: Simplifying workforce time tracking",
-            "p": [
-              "One of the key business challenges was the lack of visibility into how much time employees spent on each stage of the manufacturing process. Operators manually recorded their work, making it difficult to accurately measure labor hours, identify process inefficiencies, or compare productivity across different breaker types.",
-              "To address this, I designed a digital check-in and check-out workflow that allowed employees to start and end each assembly and testing task with a single action. The system automatically calculated the time spent on each process and associated it with the employee and the corresponding breaker type. This data was then surfaced in the web application through manager dashboards, providing insights into total man-hours and average man-hours by breaker type."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Automated employee work-hour tracking without manual calculations",
-              "Improved accuracy of labor time records for each production stage",
-              "Enabled managers to monitor Total Man Hours and Average Man Hours by Breaker Type",
-              "Helped identify production bottlenecks and opportunities to improve operational efficiency and resource planning"
-            ],
+            "h": "Decision 2: Time tracking with a single tap",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Operators logged their hours by hand, so labour data was unreliable and couldn't be broken down by task or breaker type.</p></div><div class=\"after\"><small>DECISION</small><p>I designed a single-tap check-in and check-out for each assembly and testing task. The system calculates the time and links it to the employee and the breaker type, then surfaces it in the manager dashboard.</p></div></div><h4>Impact</h4><ul><li>Work hours recorded automatically, with no manual calculation</li><li>Total and average man-hours by breaker type, visible for the first time</li><li>Bottlenecks and idle time become visible, supporting better workforce planning</li></ul>",
             "img": "img/ma-d2.jpg",
             "cap": "Tablet check-in and check-out for employee time logs, and the web man-hours dashboard."
           },
           {
-            "h": "Decision 3: Designing role-based experiences for operators and managers",
-            "p": [
-              "The manufacturing process involved two distinct user groups with different goals. Shop floor operators needed a simple, task-focused interface to quickly complete assembly, testing, and inspection activities, while managers required a comprehensive view of production progress, quality metrics, and workforce performance to make operational decisions.",
-              "Instead of designing a single interface for all users, I created role-specific experiences. The tablet application focused on helping operators efficiently execute production tasks with minimal distractions, while the web dashboard provided managers with real-time operational insights, including production status, approval queues, quality trends, total man-hours, and average cycle time by breaker type."
-            ],
-            "k": "Why it mattered",
-            "ul": [
-              "Delivered task-focused experiences tailored to each user role",
-              "Reduced cognitive load for operators by exposing only the information needed to complete production tasks",
-              "Enabled managers to monitor production progress, identify bottlenecks, and make data-driven decisions from a centralized dashboard",
-              "Improved visibility across the entire manufacturing lifecycle, from assembly to final inspection"
-            ],
+            "h": "Decision 3: Separate experiences for operators and managers",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Operators needed speed and focus on the shop floor. Managers needed the big picture. One interface would have served neither group well.</p></div><div class=\"after\"><small>DECISION</small><p>A task-focused tablet app for operators that shows only what the current step needs, and a web dashboard for managers covering production status, approval queues, quality trends, man-hours and cycle times.</p></div></div><h4>Impact</h4><ul><li>Lower cognitive load for operators on the shop floor</li><li>One central place for managers to track progress and make decisions</li></ul>",
             "img": "img/ma-d3.jpg",
             "cap": "Web dashboard for managers and tablet app for operators."
           }
@@ -322,18 +297,9 @@
       {
         "h": "Outcome",
         "p": [
-          "The project successfully transformed a manual, paper-based manufacturing workflow into a digital production management platform that streamlined both production documentation and workforce tracking.",
-          "The solution enabled:"
+          "The platform turned a manual, paper-based process into a digital production system, covering both documentation and workforce tracking."
         ],
-        "ul": null,
-        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><p>End-to-end digitization of assembly, testing, and final inspection workflows</p></div><div class=\"card\"><span class=\"n\">02</span><p>Real-time visibility into production progress across the shop floor</p></div><div class=\"card\"><span class=\"n\">03</span><p>Digital check-in and check-out for production tasks, with automatic calculation of work duration</p></div><div class=\"card\"><span class=\"n\">04</span><p>Centralized storage of inspection data, measurements, photographs, and approvals</p></div><div class=\"card\"><span class=\"n\">05</span><p>Improved traceability and data accuracy by replacing manual documentation with standardized digital forms</p></div><div class=\"card\"><span class=\"n\">06</span><p>A scalable platform that supports manufacturing operations while providing supervisors with actionable production insights</p></div></div>"
-      },
-      {
-        "h": "Business and user outcomes",
-        "p": [
-          "Beyond digitizing the workflow, the platform changed how management runs the shop floor:"
-        ],
-        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><h5>Improved employee time tracking</h5><p>Management can accurately monitor employee working hours, with better visibility into productive and non-productive time, helping reduce unnecessary payroll expenses.</p></div><div class=\"card\"><span class=\"n\">02</span><h5>Better assembly progress monitoring</h5><p>Tracking the progress of individual assemblies is simpler, so managers can quickly see how much work is complete and which activities are pending.</p></div><div class=\"card\"><span class=\"n\">03</span><h5>Improved operational visibility</h5><p>A consolidated view of employee hours, assembly progress and work status makes overall operational performance easier to monitor.</p></div><div class=\"card\"><span class=\"n\">04</span><h5>Reduced manual tracking effort</h5><p>Monitoring working hours and assembly progress depends less on manual tracking and repetitive follow-ups.</p></div><div class=\"card\"><span class=\"n\">05</span><h5>More informed management decisions</h5><p>Operational data is easier to access and understand, supporting decisions on workforce allocation, productivity and project planning.</p></div><div class=\"card\"><span class=\"n\">06</span><h5>Improved resource utilisation</h5><p>Management can see how employee time and resources are used, creating opportunities to optimise workforce allocation and minimise idle time.</p></div><div class=\"card\"><span class=\"n\">07</span><h5>Increased process transparency</h5><p>Clear visibility into each assembly and employee activity helps managers identify delays and track work more effectively.</p></div></div>"
+        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><h5>On the shop floor</h5><p>Assembly, testing and inspection are fully digital. Inspection data, measurements, photos and approvals live in one place, with standardized forms in place of handwritten ones.</p></div><div class=\"card\"><span class=\"n\">02</span><h5>For management</h5><p>Live visibility into assembly progress and accurate work hours, showing productive and idle time. Less chasing people for updates, and better decisions on staffing and planning.</p></div></div>"
       }
     ],
     "cls": "sc sc-median"
