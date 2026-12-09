@@ -388,93 +388,80 @@
     "img": "img/svc-cover.jpg",
     "cls": "sc",
     "title": "SC Signal VPN",
-    "full": "SC-Signals VPN Application",
-    "sub": "One tap from the map to a secure connection",
+    "full": "SC-Signals VPN: One tap from the map to a secure connection",
+    "sub": "A WireGuard VPN app for iOS and Android that turns a technical, intimidating setup into a single Quick Connect tap, with power-user detail one level down.",
     "role": "UI/UX Designer",
     "scope": "Research, UX, UI, Prototyping",
     "plat": "Mobile app",
-    "blurb": "A mobile-first app for connecting to WireGuard VPN servers, with simple server selection and connection flows that respect security and privacy needs.",
+    "blurb": "Designed a cross-platform VPN app that gets non-technical users from sign-in to a secure WireGuard connection in one tap, while keeping server-level control for advanced users.",
     "body": [
       {
         "h": "Project overview",
         "p": [
-          "SC Signal, a company specializing in secure telecommunication services, wanted to enhance its existing WireGuard VPN service with a mobile app for iOS and Android. The goal was an intuitive, seamless way for customers to connect to SC Signal’s VPN servers on the go, augmenting the current VPN application with a more user-friendly mobile experience."
+          "SC Signal, a provider of secure telecommunication services, already ran a WireGuard VPN service but had no simple way for customers to use it on the go. I designed its first mobile app for iOS and Android: one experience where anyone can sign in, pick a server and connect securely, without needing to understand VPN configuration."
         ],
-        "html": "<div class=\"glance\"><div><small>Platform</small><b>iOS and Android</b></div><div><small>Protocol</small><b>WireGuard VPN</b></div><div><small>Role</small><b>UI/UX Designer</b></div><div><small>Scope</small><b>Research to prototype</b></div><div><small>Tools</small><b>Figma</b></div></div>"
+        "html": "<div class=\"glance\"><div><small>Platform</small><b>iOS and Android</b></div><div><small>Protocol</small><b>WireGuard VPN</b></div><div><small>Users</small><b>Everyday and advanced users</b></div><div><small>Status</small><b>Designed and prototyped in Figma</b></div></div><div class=\"grid\"><div class=\"card\"><span class=\"n\">PROBLEM</span><h5>Secure, but hard to use</h5><p>Connecting to a VPN felt technical and intimidating, especially for non-technical customers, and the service had no mobile-first experience.</p></div><div class=\"card\"><span class=\"n\">MY ROLE</span><h5>UI/UX, research to prototype</h5><p>Interviewed stakeholders, studied leading VPN apps, defined the flows and information architecture, built the visual system and delivered interactive Figma prototypes.</p></div><div class=\"card\"><span class=\"n\">RESULT</span><h5>A one-tap connection</h5><p>A complete iOS and Android design where a suggested server and Quick Connect take users from opening the app to a secure connection in a single tap.</p></div></div>"
       },
       {
-        "h": "Problem statement",
+        "h": "The problem",
         "p": [
-          "SC Signal’s customers use the WireGuard protocol to connect to VPN servers for secure, private internet access. The challenge was to design a mobile application that provides:"
-        ],
-        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><h5>One app, two platforms</h5><p>Seamless VPN access on both iOS and Android.</p></div><div class=\"card\"><span class=\"n\">02</span><h5>Fast server choice</h5><p>Easy server selection and connection management.</p></div><div class=\"card\"><span class=\"n\">03</span><h5>Privacy by default</h5><p>Secure authentication and data privacy.</p></div><div class=\"card\"><span class=\"n\">04</span><h5>For everyone</h5><p>A clear interface for technical and non-technical users.</p></div></div>"
+          "SC Signal’s customers rely on the WireGuard protocol for private, secure internet access. But the service had been built with technical users in mind. Choosing a server, managing configurations and knowing whether you were actually protected all asked too much of everyday customers.",
+          "The challenge: design one mobile app that works on both iOS and Android, makes connecting effortless for non-technical users, still gives experienced users the control they expect, and earns trust through secure sign-in and an honest connection status."
+        ]
       },
       {
-        "h": "Process",
+        "h": "My role",
+        "p": [
+          "I was the UI/UX designer on the app from research to prototype. I interviewed SC Signal’s stakeholders to understand what customers needed most, analysed competing VPN apps, mapped the user flow and screen structure, built the colour and component system in Figma, and designed and prototyped every key screen for stakeholder review."
+        ]
+      },
+      {
+        "h": "How I approached it",
+        "p": [
+          "Stakeholder interviews and a review of popular apps like NordVPN and ExpressVPN pointed to the same four insights. The key one: people don’t want to manage a VPN, they want to be protected, and they want to see that they are."
+        ],
+        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">INSIGHT 1</span><h5>Speed over settings</h5><p>Users want a connection without configuration steps.</p></div><div class=\"card\"><span class=\"n\">INSIGHT 2</span><h5>Fear of setup</h5><p>Non-technical users find connecting to a VPN intimidating.</p></div><div class=\"card\"><span class=\"n\">INSIGHT 3</span><h5>Status must be obvious</h5><p>Customers wanted to know at a glance whether they were protected.</p></div><div class=\"card\"><span class=\"n\">INSIGHT 4</span><h5>Trust is the product</h5><p>Security and privacy were top concerns, so the app had to feel trustworthy from sign-in onwards.</p></div></div><div class=\"flow\"><div><b>Onboarding</b><span>Guided setup</span></div><div><b>Login + MFA</b><span>Secure sign-in</span></div><div><b>Home</b><span>Map or list view</span></div><div><b>Choose server</b><span>Quick Connect or pick one</span></div><div><b>Connected</b><span>Status at a glance</span></div></div>",
+        "img": "img/svc-1.jpg",
+        "cap": "Screen structure for login, map view, list view and profile, laid out in Figma alongside the colour styles."
+      },
+      {
+        "h": "Key design decisions",
         "subs": [
           {
-            "h": "Research",
-            "p": [
-              "I started with user research and competitive analysis, and interviewed SC Signal’s stakeholders to understand the features users needed most."
-            ],
-            "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">FINDING 1</span><h5>Quick access</h5><p>Users want a VPN connection without complex configuration steps.</p></div><div class=\"card\"><span class=\"n\">FINDING 2</span><h5>Fear of setup</h5><p>Non-technical users find connecting to a VPN intimidating.</p></div><div class=\"card\"><span class=\"n\">FINDING 3</span><h5>Clear status</h5><p>Customers preferred a clear indication of their connection status.</p></div><div class=\"card\"><span class=\"n\">FINDING 4</span><h5>Reassurance</h5><p>Security and privacy were top concerns; people needed to trust the app.</p></div></div>"
+            "h": "Decision 1: A suggested server and one Quick Connect button",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Picking a server from a long list before you can connect is a decision most users aren’t equipped to make, and it slows down the one thing they came to do.</p></div><div class=\"after\"><small>DECISION</small><p>The home screen always shows a suggested server, based on the user’s location, with a single Quick Connect button. Once connected, the same panel switches to the connected server and a clear Disconnect action.</p></div></div><h4>Impact</h4><ul><li>Connecting takes one tap from the home screen</li><li>No VPN knowledge needed to get protected</li><li>Connect and disconnect live in the same place, so the main action is always predictable</li></ul>",
+            "img": "img/svc-d1.jpg",
+            "cap": "From the map view to a secure connection with one Quick Connect tap."
           },
           {
-            "h": "Competitive analysis",
-            "p": [
-              "I examined similar VPN apps to find best practices and gaps. Popular apps like NordVPN and ExpressVPN showed how to design a clean, straightforward flow on top of powerful backend integrations."
-            ],
-            "html": "<div class=\"chips\"><span class=\"chip\">NordVPN</span><span class=\"chip\">ExpressVPN</span></div><div class=\"grid\"><div class=\"card\"><span class=\"n\">TAKEAWAY</span><h5>Minimal UI</h5><p>Focus on quick connections.</p></div><div class=\"card\"><span class=\"n\">TAKEAWAY</span><h5>Smart servers</h5><p>Simple switching and location-based recommendations.</p></div><div class=\"card\"><span class=\"n\">TAKEAWAY</span><h5>Honest status</h5><p>Clear indicators, with detailed logs for advanced users.</p></div></div>"
+            "h": "Decision 2: Map view and list view, one tap apart",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Some people think in places and want to see where servers are. Others just want to scan names. A single browsing mode would frustrate one group.</p></div><div class=\"after\"><small>DECISION</small><p>A toggle at the top of the home screen switches between an interactive map and a searchable list of countries. Both views keep the same suggested server and Quick Connect, so switching never changes how you connect.</p></div></div><h4>Impact</h4><ul><li>Users browse the way that feels natural to them</li><li>Search gets anyone to a specific country fast</li><li>A consistent connect action across both views</li></ul>",
+            "img": "img/svc-d2.jpg",
+            "cap": "The same suggested server and Quick Connect, in map view and list view."
           },
           {
-            "h": "Ideation and structure",
-            "p": [
-              "I wanted the app to feel lightweight and powerful: easy navigation for non-technical users, with advanced features available to experienced ones."
-            ],
-            "k": "Core features",
-            "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">HOME</span><h5>Dashboard</h5><p>One button to connect or disconnect, a server dropdown and a status indicator showing connection strength and server location.</p></div><div class=\"card\"><span class=\"n\">SERVERS</span><h5>Map or list</h5><p>Pick a server on a map or in a list, with automatic recommendations based on the user's location.</p></div><div class=\"card\"><span class=\"n\">STATUS</span><h5>Visual feedback</h5><p>Clear colour feedback: green for connected, red for disconnected.</p></div><div class=\"card\"><span class=\"n\">AUTH</span><h5>Login with MFA</h5><p>A simple, secure login page with multi-factor authentication to protect privacy.</p></div></div>"
+            "h": "Decision 3: Detail on demand for advanced users",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>Advanced users want IP addresses, server load, connectivity and configuration choices. Showing all of that up front would overwhelm everyone else.</p></div><div class=\"after\"><small>DECISION</small><p>Countries appear as simple cards first. Expanding one reveals its individual servers with IP, load, connectivity quality and a configuration selector, each with its own Connect button.</p></div></div><h4>Impact</h4><ul><li>A clean first screen for everyday users</li><li>Full server-level control, one level down, for experienced users</li><li>One app serves both audiences without a separate “expert mode”</li></ul>",
+            "img": "img/svc-d3.jpg",
+            "cap": "Country cards first, with server IP, load, connectivity and configuration revealed on demand."
           },
           {
-            "h": "User flow",
-            "html": "<div class=\"flow\"><div><b>Onboarding</b><span>Guided setup</span></div><div><b>Login + MFA</b><span>Secure sign-in</span></div><div><b>Home</b><span>Map or list view</span></div><div><b>Choose server</b><span>Quick Connect or pick one</span></div><div><b>Connected</b><span>Status at a glance</span></div></div>"
-          },
-          {
-            "h": "Wireframes",
-            "p": [
-              "I created low-fidelity wireframes to explore layouts for the home screen, server selection flow and settings. They fixed the structure and flow of the app and kept every key feature reachable without overwhelming the user."
-            ],
-            "img": "img/svc-1.jpg",
-            "cap": "Low-fidelity wireframes in Figma: login, map view, list view and profile."
-          },
-          {
-            "h": "Design system and visual style",
-            "p": [
-              "With the wireframes approved, I moved to high-fidelity design. The visual style follows SC Signal’s branding: clean lines, modern typography and subtle animations for smooth transitions. Colour carries meaning, so the palette is built around connection state."
-            ],
-            "html": "<div class=\"sw\"><div><i style=\"background:#2e7644\"></i><span><b>Primary</b>#2E7644</span></div><div><i style=\"background:#004744\"></i><span><b>Forest green</b>#004744</span></div><div><i style=\"background:#209eb5\"></i><span><b>Sea blue</b>#209EB5</span></div><div><i style=\"background:#4e4e4e\"></i><span><b>Dark liver</b>#4E4E4E</span></div><div><i style=\"background:#0d6c32\"></i><span><b>Confirmation</b>#0D6C32</span></div><div><i style=\"background:#f87120\"></i><span><b>Warning</b>#F87120</span></div><div><i style=\"background:#c11515\"></i><span><b>Destructive</b>#C11515</span></div></div><div class=\"states\"><span class=\"st\" style=\"background:#0d6c32\">Connected</span><span class=\"st\" style=\"background:#c11515\">Disconnected</span><span class=\"st\" style=\"background:#f87120\">Error</span></div>"
+            "h": "Decision 4: A connection status you can’t miss",
+            "html": "<div class=\"pair\"><div class=\"before\"><small>PROBLEM</small><p>In a security app, uncertainty is the worst state. If users can’t tell whether they’re protected, they stop trusting the product.</p></div><div class=\"after\"><small>DECISION</small><p>A colour system built around connection state: a red Disconnected badge, a green Connected badge on the map, an orange warning for errors, and a red-outlined Disconnect button. The palette follows SC Signal’s brand so the states feel native to it.</p></div></div><h4>Impact</h4><ul><li>Protection status readable at a glance, without reading text</li><li>Errors stand out immediately</li><li>Builds the trust a VPN depends on</li></ul><h4>Colour system</h4><div class=\"sw\"><div><i style=\"background:#2e7644\"></i><span><b>Primary</b>#2E7644</span></div><div><i style=\"background:#004744\"></i><span><b>Forest green</b>#004744</span></div><div><i style=\"background:#209eb5\"></i><span><b>Sea blue</b>#209EB5</span></div><div><i style=\"background:#4e4e4e\"></i><span><b>Dark liver</b>#4E4E4E</span></div><div><i style=\"background:#0d6c32\"></i><span><b>Confirmation</b>#0D6C32</span></div><div><i style=\"background:#f87120\"></i><span><b>Warning</b>#F87120</span></div><div><i style=\"background:#c11515\"></i><span><b>Destructive</b>#C11515</span></div></div><div class=\"states\"><span class=\"st\" style=\"background:#0d6c32\">Connected</span><span class=\"st\" style=\"background:#c11515\">Disconnected</span><span class=\"st\" style=\"background:#f87120\">Error</span></div>",
+            "img": "img/svc-d4.jpg",
+            "cap": "Disconnected and connected states, using the brand-based status colours."
           }
         ]
       },
       {
-        "h": "Key design decisions",
-        "html": "<div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><h5>Minimalist UI</h5><p>Large, easy-to-read buttons and icons so non-technical users can navigate with ease.</p></div><div class=\"card\"><span class=\"n\">02</span><h5>Colour coding</h5><p>Green for connected, red for disconnected, yellow for error: instant visual feedback.</p></div><div class=\"card\"><span class=\"n\">03</span><h5>Interactive server list</h5><p>For advanced users: server locations, ping times and other details in a compact, scrollable format.</p></div><div class=\"card\"><span class=\"n\">04</span><h5>Guided onboarding</h5><p>A step-by-step setup that helps users configure the app without effort.</p></div></div>"
-      },
-      {
-        "h": "Final screens",
+        "h": "Outcome",
         "p": [
-          "The final design in four states: the map view, the expanded server list, the searchable list view, and an active connection."
+          "I delivered a complete, prototyped design for SC Signal’s first mobile VPN app, taking a technical service and making it usable by anyone in one tap. The interactive Figma prototypes were shared with stakeholders and users for feedback."
         ],
-        "img": "img/svc-screens.jpg",
-        "cap": "High-fidelity screens, rebuilt as presentation renders of the Figma design. The connected state follows the colour system above."
-      },
-      {
-        "h": "Prototypes",
-        "p": [
-          "I built interactive prototypes in Figma to demonstrate how the app works. They were shared with stakeholders and users for feedback."
-        ]
+        "html": "<div class=\"stat\"><b>1 tap</b><span>From the home screen to a secure WireGuard connection</span></div><div class=\"grid\"><div class=\"card\"><span class=\"n\">01</span><h5>For everyday users</h5><p>A suggested server, one Quick Connect button and an unmistakable status, so getting protected needs no technical knowledge.</p></div><div class=\"card\"><span class=\"n\">02</span><h5>For advanced users</h5><p>Map and list browsing, search, and server-level detail with IP, load, connectivity and configuration, one tap away.</p></div><div class=\"card\"><span class=\"n\">03</span><h5>For SC Signal</h5><p>One design for iOS and Android with a brand-based colour system and secure sign-in with multi-factor authentication.</p></div></div>"
       }
     ],
-    "note": "The screens are presentation renders of the Figma design. No usage metrics are available for this project."
+    "note": "The screens are presentation renders of the Figma design. Business and usage metrics are not available for this project."
   },
   {
     "id": "rane",
